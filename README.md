@@ -281,6 +281,6 @@ Have an idea for a better playlist mapping, a cleaner dashboard, or a new way to
 | Team member | Contribution area |
 | --- | --- |
 | **Mohammed Zayid Khan** | Led the hardware setup and end-to-end integration, connecting the ESP32 gesture input, facial-expression pipeline, Spotify playback, and logging. |
-| **Mohammad Hassan** | Designed the web interface and worked on the playback experience. |
+| **Mohammad Hassaan** | Designed the web interface and worked on the playback experience. |
 | **Mohammad Muneeb** | Worked on gesture-to-playback controls and tested the ESP32 prototype. |
 | **Mohammad Umair Z** | Organized mood-based playlists, checked the logging workflow, and prepared the demo. |
